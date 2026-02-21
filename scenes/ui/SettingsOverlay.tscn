@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://dh8lqrum0143s"]
+
+[ext_resource type="Script" uid="uid://bylpe2tknkvr3" path="res://scripts/ui/settings_overlay.gd" id="1_eae26"]
+[ext_resource type="Texture2D" uid="uid://njgdn6p3vv11" path="res://assets/ui/panels/panel_settings.png" id="1_ouuir"]
+
+[node name="SettingsOverlay" type="Control" unique_id=973021782]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_eae26")
+
+[node name="Dim" type="ColorRect" parent="." unique_id=704080565]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.28235295)
+
+[node name="Window" type="Panel" parent="." unique_id=1894230930]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -500.0
+offset_top = -375.0
+offset_right = 500.0
+offset_bottom = 375.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelBG" type="TextureRect" parent="Window" unique_id=2052395898]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_ouuir")

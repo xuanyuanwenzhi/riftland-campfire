@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://jt0pg5xs18rc"]
+
+[ext_resource type="Script" uid="uid://p1865jg474la" path="res://scripts/ui/save_slot.gd" id="1_ihsrw"]
+[ext_resource type="Texture2D" uid="uid://dt6iwi7atdof5" path="res://assets/ui/panels/panel_save_slot.png" id="1_pfs7c"]
+[ext_resource type="FontFile" uid="uid://coxnkbttpen12" path="res://assets/ui/fonts/LXGWWenKai-Regular.ttf" id="3_h12gu"]
+[ext_resource type="FontFile" uid="uid://cx5b1ir07rcry" path="res://assets/ui/fonts/SmileySans-Oblique.ttf" id="4_ves38"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ihsrw"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_h12gu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ves38"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hxrug"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_p2b1o"]
+
+[node name="SaveSlot" type="Button" unique_id=1321996380]
+custom_minimum_size = Vector2(0, 250)
+anchors_preset = -1
+anchor_right = 0.312
+anchor_bottom = 0.231
+offset_right = 0.95996094
+offset_bottom = 0.519989
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ihsrw")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_h12gu")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_ves38")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_hxrug")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_p2b1o")
+toggle_mode = true
+script = ExtResource("1_ihsrw")
+
+[node name="BG" type="TextureRect" parent="." unique_id=1433368929]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_pfs7c")
+expand_mode = 1
+
+[node name="Pad" type="MarginContainer" parent="." unique_id=1833678349]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 60
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 60
+theme_override_constants/margin_bottom = 50
+
+[node name="Texts" type="VBoxContainer" parent="Pad" unique_id=1551790429]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Pad/Texts" unique_id=405745180]
+layout_mode = 2
+
+[node name="LblName" type="Label" parent="Pad/Texts/HBoxContainer" unique_id=973352051]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("3_h12gu")
+theme_override_font_sizes/font_size = 36
+
+[node name="LblId" type="Label" parent="Pad/Texts/HBoxContainer" unique_id=1028890877]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("4_ves38")
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Pad/Texts" unique_id=1062434681]
+layout_mode = 2
+
+[node name="LblCreated" type="Label" parent="Pad/Texts/HBoxContainer2" unique_id=493855726]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("4_ves38")
+theme_override_font_sizes/font_size = 24
+
+[node name="LblLast" type="Label" parent="Pad/Texts/HBoxContainer2" unique_id=1321772764]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("4_ves38")
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 2

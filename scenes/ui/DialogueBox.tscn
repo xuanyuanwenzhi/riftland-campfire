@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://cnndc4nh0h444"]
+
+[ext_resource type="Texture2D" uid="uid://c7yh67phf87gk" path="res://assets/ui/panels/panel_dialog.png" id="1_2c88n"]
+[ext_resource type="Script" uid="uid://6rbx2umn7g62" path="res://scripts/ui/dialogue_scene.gd" id="1_nfm5p"]
+[ext_resource type="FontFile" uid="uid://cx5b1ir07rcry" path="res://assets/ui/fonts/SmileySans-Oblique.ttf" id="2_ggoq5"]
+
+[node name="DialogueBox" type="Control" unique_id=1969961400]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nfm5p")
+
+[node name="AvatarLeft" type="TextureRect" parent="." unique_id=217649363]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -900.0
+offset_right = 600.0
+grow_vertical = 0
+stretch_mode = 5
+
+[node name="AvatarRight" type="TextureRect" parent="." unique_id=2011112520]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -600.0
+offset_top = -900.0
+grow_horizontal = 0
+grow_vertical = 0
+stretch_mode = 5
+
+[node name="DialogueBG" type="TextureRect" parent="." unique_id=1571304282]
+modulate = Color(1, 1, 1, 0.78431374)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -480.0
+offset_bottom = 32.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("1_2c88n")
+
+[node name="DialogueText" type="Label" parent="DialogueBG" unique_id=118342192]
+layout_mode = 1
+offset_left = 99.0
+offset_top = 128.0
+offset_right = 1858.0
+offset_bottom = 343.0
+theme_override_font_sizes/font_size = 32
+autowrap_mode = 2
+
+[node name="ClickHint" type="Label" parent="." unique_id=1682297391]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -240.0
+offset_top = -130.0
+offset_right = -86.0
+offset_bottom = -71.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_ggoq5")
+theme_override_font_sizes/font_size = 48
+text = "点击继续"

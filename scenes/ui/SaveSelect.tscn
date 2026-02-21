@@ -1,0 +1,157 @@
+[gd_scene format=3 uid="uid://dhb8545g6rcsp"]
+
+[ext_resource type="Texture2D" uid="uid://dd2gew55y03c3" path="res://assets/art/backgrounds/bg_save_select.png" id="1_6o6ir"]
+[ext_resource type="Script" uid="uid://c7mobe0tjm64h" path="res://scripts/ui/save_select.gd" id="1_nmuln"]
+[ext_resource type="Texture2D" uid="uid://jufsodqbv38w" path="res://assets/ui/icons/btn_save_load.png" id="2_h50yo"]
+[ext_resource type="FontFile" uid="uid://coxnkbttpen12" path="res://assets/ui/fonts/LXGWWenKai-Regular.ttf" id="3_4uvo6"]
+[ext_resource type="Texture2D" uid="uid://dmrx5ls441a85" path="res://assets/ui/icons/btn_save_newstart.png" id="4_nmuln"]
+[ext_resource type="Texture2D" uid="uid://cno0ppev81g7g" path="res://assets/ui/icons/btn_save_more.png" id="5_nqn6m"]
+[ext_resource type="Texture2D" uid="uid://cwomomhdw8dm2" path="res://assets/ui/icons/btn_save_settings.png" id="6_6ttye"]
+[ext_resource type="PackedScene" uid="uid://c8t551ke6pdiq" path="res://scenes/ui/NewGameOverlay.tscn" id="8_nqn6m"]
+[ext_resource type="PackedScene" uid="uid://cseyjxgjmhn18" path="res://scenes/ui/SaveListPanel.tscn" id="9_nqn6m"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nqn6m"]
+
+[node name="SaveSelect" type="Control" unique_id=595459191]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nmuln")
+
+[node name="BG" type="TextureRect" parent="." unique_id=1138126814]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_6o6ir")
+stretch_mode = 6
+
+[node name="LeftPanel" type="Control" parent="." unique_id=2084380283]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 720.0
+grow_vertical = 2
+
+[node name="MenuBox" type="VBoxContainer" parent="LeftPanel" unique_id=1056268031]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 200.0
+offset_top = 280.0
+offset_right = 200.0
+offset_bottom = 280.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 24
+
+[node name="BtnLoad" type="TextureButton" parent="LeftPanel/MenuBox" unique_id=1960323450]
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("2_h50yo")
+
+[node name="text" type="Label" parent="LeftPanel/MenuBox/BtnLoad" unique_id=652452302]
+z_index = 10
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -72.0
+offset_top = -14.0
+offset_right = 72.0
+offset_bottom = 31.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.3525762, 0.22373825, 0.077226795, 1)
+theme_override_fonts/font = ExtResource("3_4uvo6")
+theme_override_font_sizes/font_size = 36
+text = "读取存档"
+
+[node name="BtnNewStart" type="TextureButton" parent="LeftPanel/MenuBox" unique_id=1730167916]
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("4_nmuln")
+
+[node name="text" type="Label" parent="LeftPanel/MenuBox/BtnNewStart" unique_id=1330105794]
+z_index = 10
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -72.0
+offset_top = -14.0
+offset_right = 72.0
+offset_bottom = 31.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.3525762, 0.22373825, 0.077226795, 1)
+theme_override_fonts/font = ExtResource("3_4uvo6")
+theme_override_font_sizes/font_size = 36
+text = "新的开始"
+
+[node name="BtnMore" type="TextureButton" parent="LeftPanel/MenuBox" unique_id=330573397]
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("5_nqn6m")
+
+[node name="text" type="Label" parent="LeftPanel/MenuBox/BtnMore" unique_id=304968597]
+z_index = 10
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -64.0
+offset_top = -14.0
+offset_right = 64.0
+offset_bottom = 31.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.3525762, 0.22373825, 0.077226795, 1)
+theme_override_fonts/font = ExtResource("3_4uvo6")
+theme_override_font_sizes/font_size = 36
+text = " 更  多"
+
+[node name="BtnSettings" type="TextureButton" parent="LeftPanel/MenuBox" unique_id=1069571963]
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("6_6ttye")
+
+[node name="text" type="Label" parent="LeftPanel/MenuBox/BtnSettings" unique_id=2041666628]
+z_index = 10
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -64.0
+offset_top = -14.0
+offset_right = 64.0
+offset_bottom = 31.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.3525762, 0.22373825, 0.077226795, 1)
+theme_override_fonts/font = ExtResource("3_4uvo6")
+theme_override_font_sizes/font_size = 36
+text = " 设  置"
+
+[node name="NewGameOverlay" parent="." unique_id=1020159047 instance=ExtResource("8_nqn6m")]
+visible = false
+layout_mode = 1
+
+[node name="SaveListPanel" parent="." unique_id=958317364 instance=ExtResource("9_nqn6m")]
+visible = false
+layout_mode = 1
+theme_override_styles/panel = SubResource("StyleBoxEmpty_nqn6m")

@@ -1,0 +1,159 @@
+[gd_scene format=3 uid="uid://q2n257rft8l2"]
+
+[ext_resource type="Texture2D" uid="uid://bn0estbvdn8yn" path="res://assets/art/cg/cg_01_find_notebook.png" id="1_cf71h"]
+[ext_resource type="Script" uid="uid://cxjbsfgupaj27" path="res://scripts/cg/intro_cg.gd" id="1_t65bg"]
+[ext_resource type="Texture2D" uid="uid://bh2by0dy5ul8x" path="res://assets/art/cg/cg_02_notebook_cover.png" id="2_t65bg"]
+[ext_resource type="Texture2D" uid="uid://bfvitmckcswuw" path="res://assets/art/cg/cg_03_open_pages.png" id="3_g56mx"]
+[ext_resource type="Texture2D" uid="uid://bho8wca5m8aqi" path="res://assets/art/cg/cg_04_world_glimpse.png" id="4_g8b63"]
+[ext_resource type="Texture2D" uid="uid://4g1uhsohvick" path="res://assets/art/cg/cg_05_gem_burst.png" id="5_yfb1j"]
+[ext_resource type="Texture2D" uid="uid://ti8sjehcnfov" path="res://assets/art/vfx/fx_glow.png" id="6_ebuu6"]
+
+[node name="IntroCg" type="Control" unique_id=1716872052]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_t65bg")
+
+[node name="BG" type="ColorRect" parent="." unique_id=1207407471]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Stage" type="Control" parent="." unique_id=1835669648]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -180.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Img_TL" type="TextureRect" parent="Stage" unique_id=1772559056]
+clip_contents = true
+layout_mode = 1
+offset_right = 966.0
+offset_bottom = 453.0
+texture = ExtResource("1_cf71h")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Img_TR" type="TextureRect" parent="Stage" unique_id=1594683440]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -953.0
+offset_bottom = 457.0
+grow_horizontal = 0
+texture = ExtResource("2_t65bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Img_BL" type="TextureRect" parent="Stage" unique_id=2006597033]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -446.0
+offset_right = 966.0
+grow_vertical = 0
+texture = ExtResource("3_g56mx")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Img_BR" type="TextureRect" parent="Stage" unique_id=1616356186]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -955.0
+offset_top = -445.0
+grow_horizontal = 0
+grow_vertical = 0
+texture = ExtResource("4_g8b63")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Img_Center" type="TextureRect" parent="Stage" unique_id=1898093102]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -284.0
+offset_top = -200.0
+offset_right = 282.0
+offset_bottom = 369.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_yfb1j")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Img_Overlay" type="TextureRect" parent="Stage" unique_id=850694555]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -281.0
+offset_top = -227.0
+offset_right = 283.0
+offset_bottom = 267.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("6_ebuu6")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SubtitleBar" type="Control" parent="." unique_id=1379122166]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -180.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="BarBG" type="ColorRect" parent="SubtitleBar" unique_id=1449122959]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.9411765)
+
+[node name="Margin" type="MarginContainer" parent="SubtitleBar" unique_id=289750428]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 22
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 22
+
+[node name="Label" type="Label" parent="SubtitleBar/Margin" unique_id=1311289360]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+horizontal_alignment = 1
+vertical_alignment = 1

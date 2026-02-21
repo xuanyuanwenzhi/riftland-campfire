@@ -1,0 +1,333 @@
+[gd_scene format=3 uid="uid://dk0debhb7cbor"]
+
+[ext_resource type="PackedScene" uid="uid://6hl8vbida0l5" path="res://scenes/battle/UnitSlot.tscn" id="1_1dyl0"]
+[ext_resource type="Script" uid="uid://dd21ut723rkrp" path="res://scripts/battle/battle_scene_select.gd" id="1_jb5ws"]
+[ext_resource type="Texture2D" uid="uid://b7c52i0yg1uwr" path="res://assets/ui/icons/btn_battle_retreat.png" id="3_qcili"]
+[ext_resource type="Texture2D" uid="uid://di0k63vvjqg10" path="res://assets/ui/panels/panel_detalis_bg.png" id="3_vd1me"]
+[ext_resource type="Texture2D" uid="uid://3mv87bcqxi5r" path="res://assets/ui/icons/btn_battle_capture.png" id="4_4ro08"]
+[ext_resource type="Texture2D" uid="uid://c0tic7r0q1ys2" path="res://assets/ui/icons/btn_temporary.png" id="4_t3o3d"]
+[ext_resource type="Texture2D" uid="uid://v4cfe05kq0x0" path="res://assets/ui/icons/btn_battle_item.png" id="5_5u8xp"]
+[ext_resource type="Texture2D" uid="uid://cfyyepevy7pgg" path="res://assets/ui/hud/hp_bar_bg_m.png" id="5_q8wks"]
+[ext_resource type="Texture2D" uid="uid://q4063u81euuv" path="res://assets/ui/hud/hp_bar_fill_m.png" id="6_5282s"]
+[ext_resource type="Texture2D" uid="uid://vh5j53j5fowe" path="res://assets/ui/icons/btn_battle_allattack.png" id="6_yvj2l"]
+[ext_resource type="Texture2D" uid="uid://udnh1mvx1ubg" path="res://assets/ui/hud/mp_bar_fill_m.png" id="7_nnhtb"]
+[ext_resource type="Texture2D" uid="uid://bd74ug3rgqpbd" path="res://assets/ui/icons/btn_battle_start.png" id="7_ntma3"]
+
+[node name="BattleScene" type="Control" unique_id=1875491110]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_jb5ws")
+
+[node name="RootVBox" type="VBoxContainer" parent="." unique_id=1894991529]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 8
+
+[node name="TopMargin" type="MarginContainer" parent="RootVBox" unique_id=969019128]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 64
+
+[node name="TopArea" type="HBoxContainer" parent="RootVBox/TopMargin" unique_id=1700419887]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="AllySide" type="VBoxContainer" parent="RootVBox/TopMargin/TopArea" unique_id=84552307]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="AllyTitle" type="Label" parent="RootVBox/TopMargin/TopArea/AllySide" unique_id=439671370]
+layout_mode = 2
+text = "ALLY"
+
+[node name="AllyGrid" type="GridContainer" parent="RootVBox/TopMargin/TopArea/AllySide" unique_id=1762449897]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 3
+
+[node name="Slot_A_-1_-1" parent="RootVBox/TopMargin/TopArea/AllySide/AllyGrid" unique_id=742099750 instance=ExtResource("1_1dyl0")]
+layout_mode = 2
+toggle_mode = true
+
+[node name="Slot_A_0_-1" parent="RootVBox/TopMargin/TopArea/AllySide/AllyGrid" unique_id=1229730379 instance=ExtResource("1_1dyl0")]
+layout_mode = 2
+
+[node name="Slot_A_1_-1" parent="RootVBox/TopMargin/TopArea/AllySide/AllyGrid" unique_id=171328488 instance=ExtResource("1_1dyl0")]
+layout_mode = 2
+
+[node name="Slot_A_-1_0" parent="RootVBox/TopMargin/TopArea/AllySide/AllyGrid" unique_id=1826788505 instance=ExtResource("1_1dyl0")]
+layout_mode = 2
+
+[node name="Slot_A_0_0" parent="RootVBox/TopMargin/TopArea/AllySide/AllyGrid" unique_id=336953187 instance=ExtResource("1_1dyl0")]
+layout_mode = 2
+
+[node name="Slot_A_1_0" parent="RootVBox/TopMargin/TopArea/AllySide/AllyGrid" unique_id=1708887222 instance=ExtResource("1_1dyl0")]
+layout_mode = 2
+
+[node name="Slot_A_-1_1" parent="RootVBox/TopMargin/TopArea/AllySide/AllyGrid" unique_id=40037747 instance=ExtResource("1_1dyl0")]
+layout_mode = 2
+
+[node name="Slot_A_0_1" parent="RootVBox/TopMargin/TopArea/AllySide/AllyGrid" unique_id=1310430074 instance=ExtResource("1_1dyl0")]
+layout_mode = 2
+
+[node name="Slot_A_1_1" parent="RootVBox/TopMargin/TopArea/AllySide/AllyGrid" unique_id=111511334 instance=ExtResource("1_1dyl0")]
+layout_mode = 2
+
+[node name="CenterSide" type="VBoxContainer" parent="RootVBox/TopMargin/TopArea" unique_id=2104733418]
+custom_minimum_size = Vector2(240, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="EnemySide" type="VBoxContainer" parent="RootVBox/TopMargin/TopArea" unique_id=1237412059]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="EnemyTitle" type="Label" parent="RootVBox/TopMargin/TopArea/EnemySide" unique_id=1016401720]
+layout_mode = 2
+text = "ENEMY"
+
+[node name="EnemyGrid" type="GridContainer" parent="RootVBox/TopMargin/TopArea/EnemySide" unique_id=22759127]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 3
+
+[node name="Slot_E_-1_-1" parent="RootVBox/TopMargin/TopArea/EnemySide/EnemyGrid" unique_id=989440239 instance=ExtResource("1_1dyl0")]
+layout_mode = 2
+
+[node name="Slot_E_0_-1" parent="RootVBox/TopMargin/TopArea/EnemySide/EnemyGrid" unique_id=1813093932 instance=ExtResource("1_1dyl0")]
+layout_mode = 2
+
+[node name="Slot_E_1_-1" parent="RootVBox/TopMargin/TopArea/EnemySide/EnemyGrid" unique_id=2136592100 instance=ExtResource("1_1dyl0")]
+layout_mode = 2
+
+[node name="Slot_E_-1_0" parent="RootVBox/TopMargin/TopArea/EnemySide/EnemyGrid" unique_id=652811979 instance=ExtResource("1_1dyl0")]
+layout_mode = 2
+
+[node name="Slot_E_0_0" parent="RootVBox/TopMargin/TopArea/EnemySide/EnemyGrid" unique_id=1627050107 instance=ExtResource("1_1dyl0")]
+layout_mode = 2
+
+[node name="Slot_E_1_0" parent="RootVBox/TopMargin/TopArea/EnemySide/EnemyGrid" unique_id=2097871649 instance=ExtResource("1_1dyl0")]
+layout_mode = 2
+
+[node name="Slot_E_-1_1" parent="RootVBox/TopMargin/TopArea/EnemySide/EnemyGrid" unique_id=1913602839 instance=ExtResource("1_1dyl0")]
+layout_mode = 2
+
+[node name="Slot_E_0_1" parent="RootVBox/TopMargin/TopArea/EnemySide/EnemyGrid" unique_id=322766302 instance=ExtResource("1_1dyl0")]
+layout_mode = 2
+
+[node name="Slot_E_1_1" parent="RootVBox/TopMargin/TopArea/EnemySide/EnemyGrid" unique_id=2143682394 instance=ExtResource("1_1dyl0")]
+layout_mode = 2
+
+[node name="GlobalPanel" type="Control" parent="RootVBox/TopMargin/TopArea" unique_id=937970532]
+custom_minimum_size = Vector2(260, 0)
+layout_mode = 2
+
+[node name="GlobalRoot" type="HBoxContainer" parent="RootVBox/TopMargin/TopArea/GlobalPanel" unique_id=1855940455]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ExpandArea" type="PanelContainer" parent="RootVBox/TopMargin/TopArea/GlobalPanel/GlobalRoot" unique_id=16845966]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ExpandMargin" type="MarginContainer" parent="RootVBox/TopMargin/TopArea/GlobalPanel/GlobalRoot/ExpandArea" unique_id=110210539]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="Scroll" type="ScrollContainer" parent="RootVBox/TopMargin/TopArea/GlobalPanel/GlobalRoot/ExpandArea/ExpandMargin" unique_id=1710865093]
+layout_mode = 2
+
+[node name="ListVBox" type="VBoxContainer" parent="RootVBox/TopMargin/TopArea/GlobalPanel/GlobalRoot/ExpandArea/ExpandMargin/Scroll" unique_id=2025940260]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BtnDummy1" type="Button" parent="RootVBox/TopMargin/TopArea/GlobalPanel/GlobalRoot/ExpandArea/ExpandMargin/Scroll/ListVBox" unique_id=740293626]
+layout_mode = 2
+text = "Ball A"
+
+[node name="BtnDummy2" type="Button" parent="RootVBox/TopMargin/TopArea/GlobalPanel/GlobalRoot/ExpandArea/ExpandMargin/Scroll/ListVBox" unique_id=1357041571]
+layout_mode = 2
+text = "Ball B"
+
+[node name="BtnDummy3" type="Button" parent="RootVBox/TopMargin/TopArea/GlobalPanel/GlobalRoot/ExpandArea/ExpandMargin/Scroll/ListVBox" unique_id=1132963279]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Potion S"
+
+[node name="MainColumn" type="VBoxContainer" parent="RootVBox/TopMargin/TopArea/GlobalPanel/GlobalRoot" unique_id=324817291]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="BtnRetreat" type="TextureButton" parent="RootVBox/TopMargin/TopArea/GlobalPanel/GlobalRoot/MainColumn" unique_id=1747552045]
+layout_mode = 2
+texture_normal = ExtResource("3_qcili")
+
+[node name="BtnCatch" type="TextureButton" parent="RootVBox/TopMargin/TopArea/GlobalPanel/GlobalRoot/MainColumn" unique_id=1742867657]
+layout_mode = 2
+texture_normal = ExtResource("4_4ro08")
+
+[node name="BtnItem" type="TextureButton" parent="RootVBox/TopMargin/TopArea/GlobalPanel/GlobalRoot/MainColumn" unique_id=1918897708]
+layout_mode = 2
+texture_normal = ExtResource("5_5u8xp")
+
+[node name="BtnAllAttack" type="TextureButton" parent="RootVBox/TopMargin/TopArea/GlobalPanel/GlobalRoot/MainColumn" unique_id=1287457180]
+layout_mode = 2
+texture_normal = ExtResource("6_yvj2l")
+
+[node name="BtnStartTurn" type="TextureButton" parent="RootVBox/TopMargin/TopArea/GlobalPanel/GlobalRoot/MainColumn" unique_id=1856450643]
+layout_mode = 2
+texture_normal = ExtResource("7_ntma3")
+
+[node name="BottomArea" type="Control" parent="." unique_id=68511587]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -250.0
+offset_right = 750.0
+grow_vertical = 0
+
+[node name="PanelRoot" type="Control" parent="BottomArea" unique_id=1908089671]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BG" type="TextureRect" parent="BottomArea/PanelRoot" unique_id=1140927089]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_vd1me")
+
+[node name="Overlay" type="Control" parent="BottomArea/PanelRoot" unique_id=770956361]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BtnAttack" type="TextureButton" parent="BottomArea/PanelRoot/Overlay" unique_id=602572882]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 124.0
+offset_right = 319.0
+offset_bottom = 200.0
+texture_normal = ExtResource("4_t3o3d")
+stretch_mode = 5
+
+[node name="BtnWait" type="TextureButton" parent="BottomArea/PanelRoot/Overlay" unique_id=1835963928]
+layout_mode = 0
+offset_left = 332.0
+offset_top = 124.0
+offset_right = 373.0
+offset_bottom = 196.0
+texture_normal = ExtResource("4_t3o3d")
+stretch_mode = 0
+
+[node name="BtnSkill1" type="TextureButton" parent="BottomArea/PanelRoot/Overlay" unique_id=515760629]
+layout_mode = 0
+offset_left = 408.0
+offset_top = 96.0
+offset_right = 663.0
+offset_bottom = 136.0
+texture_normal = ExtResource("4_t3o3d")
+stretch_mode = 0
+
+[node name="BtnSkill2" type="TextureButton" parent="BottomArea/PanelRoot/Overlay" unique_id=430122920]
+layout_mode = 0
+offset_left = 412.0
+offset_top = 159.0
+offset_right = 656.0
+offset_bottom = 199.0
+texture_normal = ExtResource("4_t3o3d")
+stretch_mode = 0
+
+[node name="NameLabel" type="Label" parent="BottomArea/PanelRoot/Overlay" unique_id=1945372406]
+layout_mode = 0
+offset_left = 95.0
+offset_top = 145.0
+offset_right = 135.0
+offset_bottom = 168.0
+text = "name"
+
+[node name="LevelLabel" type="Label" parent="BottomArea/PanelRoot/Overlay" unique_id=700501253]
+layout_mode = 0
+offset_left = 103.0
+offset_top = 164.0
+offset_right = 143.0
+offset_bottom = 187.0
+text = "lv10"
+
+[node name="Avatar" type="TextureRect" parent="BottomArea/PanelRoot/Overlay" unique_id=974968463]
+layout_mode = 0
+offset_left = 83.0
+offset_top = 24.0
+offset_right = 188.0
+offset_bottom = 118.0
+
+[node name="Elem1" type="TextureRect" parent="BottomArea/PanelRoot/Overlay" unique_id=1583717657]
+layout_mode = 0
+offset_left = 170.0
+offset_top = 141.0
+offset_right = 186.0
+offset_bottom = 157.0
+texture = ExtResource("4_t3o3d")
+
+[node name="Elem2" type="TextureRect" parent="BottomArea/PanelRoot/Overlay" unique_id=1419200148]
+layout_mode = 0
+offset_left = 166.0
+offset_top = 176.0
+offset_right = 182.0
+offset_bottom = 193.0
+texture = ExtResource("4_t3o3d")
+
+[node name="HPBar" type="TextureProgressBar" parent="BottomArea/PanelRoot/Overlay" unique_id=1234846915]
+layout_mode = 0
+offset_left = 212.0
+offset_top = 71.0
+offset_right = 387.0
+offset_bottom = 96.0
+value = 70.0
+texture_under = ExtResource("5_q8wks")
+texture_progress = ExtResource("6_5282s")
+
+[node name="MPBar" type="TextureProgressBar" parent="BottomArea/PanelRoot/Overlay" unique_id=1383567388]
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 0
+offset_left = 212.0
+offset_top = 93.0
+offset_right = 387.0
+offset_bottom = 118.0
+mouse_filter = 2
+texture_under = ExtResource("5_q8wks")
+texture_progress = ExtResource("7_nnhtb")

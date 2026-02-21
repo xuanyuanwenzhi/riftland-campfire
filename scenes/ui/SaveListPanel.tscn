@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://cseyjxgjmhn18"]
+
+[ext_resource type="Script" uid="uid://bxdnsjbtdpj4q" path="res://scripts/ui/save_list_panel.gd" id="1_x68x1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_x68x1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qgcrn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_uddx7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1dq5g"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kpg8f"]
+
+[node name="SaveListPanel" type="Panel" unique_id=958317364]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_x68x1")
+
+[node name="Backdrop" type="Button" parent="." unique_id=632392496]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_x68x1")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_qgcrn")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_uddx7")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_1dq5g")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_kpg8f")
+
+[node name="Content" type="Control" parent="." unique_id=1222927221]
+layout_mode = 1
+anchor_left = 0.55200005
+anchor_right = 0.896
+anchor_bottom = 1.0
+offset_left = 0.15991211
+offset_right = -0.32006836
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Scroll" type="ScrollContainer" parent="Content" unique_id=2033239001]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Margin" type="MarginContainer" parent="Content/Scroll" unique_id=2098027695]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = 100
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_bottom = 100
+
+[node name="SaveList" type="VBoxContainer" parent="Content/Scroll/Margin" unique_id=1704859615]
+layout_mode = 2
+theme_override_constants/separation = 24

@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://bq58jcq6hutd6"]
+
+[ext_resource type="Script" uid="uid://cylkit8gygikn" path="res://scripts/ui/main_menu.gd" id="1_2ysvc"]
+[ext_resource type="Texture2D" uid="uid://b35mp1rxy1ewp" path="res://assets/art/backgrounds/bg_main_menu.png" id="1_iwbf0"]
+[ext_resource type="Texture2D" uid="uid://b54pjto885dtn" path="res://assets/ui/icons/btn_start_game.png" id="2_2ysvc"]
+[ext_resource type="Texture2D" uid="uid://daa0vxbss38ce" path="res://assets/ui/icons/btn_settings.png" id="3_xpiny"]
+[ext_resource type="PackedScene" uid="uid://dh8lqrum0143s" path="res://scenes/ui/SettingsOverlay.tscn" id="5_xpiny"]
+
+[node name="MainMenu" type="Control" unique_id=536232080]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2ysvc")
+
+[node name="BG" type="TextureRect" parent="." unique_id=299588568]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_iwbf0")
+
+[node name="BtnStart" type="TextureButton" parent="." unique_id=1725705120]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -300.0
+offset_top = -440.0
+offset_right = 300.0
+offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 0
+texture_normal = ExtResource("2_2ysvc")
+
+[node name="BtnSettings" type="TextureButton" parent="." unique_id=912327033]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -200.0
+offset_top = -180.0
+offset_right = -72.0
+offset_bottom = -52.0
+grow_horizontal = 0
+grow_vertical = 0
+texture_normal = ExtResource("3_xpiny")
+
+[node name="SettingsOverlay" parent="." unique_id=973021782 instance=ExtResource("5_xpiny")]
+visible = false
+layout_mode = 1

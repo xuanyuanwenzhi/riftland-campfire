@@ -1,0 +1,128 @@
+{
+  "dialogues": [
+	{
+	  "id": "novice_tutorial",
+	  "trigger_progress": 2,
+	  "auto_play": true,
+	  "bg_music": "",
+	  "characters": {
+		"protagonist": {
+		  "name": "主角",
+		  "avatar_path": "res://assets/art/portraits/panel_protagonist.png",
+		  "position": "left"
+		},
+		"du": {
+		  "name": "寻路者·渡",
+		  "avatar_path": "res://assets/art/portraits/panel_npc_du.png",
+		  "position": "right"
+		},
+		"lan": {
+		  "name": "测相师·岚",
+		  "avatar_path": "res://assets/art/portraits/panel_npc_lan.png",
+		  "position": "right"
+		},
+		"kun": {
+		  "name": "灵兽·邪恶坤",
+		  "avatar_path": "res://assets/art/portraits/kun_xiee.png",
+		  "position": "right"
+		}
+	  },
+	  "content": [
+		{
+		  "char_key": "protagonist",
+		  "text": "啊……(醒来) 这是哪里？我不是在家里整理东西吗……",
+		  "voice": "",
+		  "wait_time": 0
+		},
+		{
+		  "char_key": "du",
+		  "text": "醒了？别乱动。这里是小镇外围巡境路段，你身上那本册子——不是普通人的东西。",
+		  "voice": "",
+		  "wait_time": 0
+		},
+		{
+		  "char_key": "protagonist",
+		  "text": "册子？……你说的是这个？我只记得它摔了一下，然后一阵白光……",
+		  "voice": "",
+		  "wait_time": 0
+		},
+		{
+		  "char_key": "lan",
+		  "text": "探路册封面的锚晶裂了，而且频谱读数很不正常——像“跨界牵引”留下的回响。",
+		  "voice": "",
+		  "wait_time": 0
+		},
+		{
+		  "char_key": "protagonist",
+		  "text": "跨界……牵引？你是说我穿越了？",
+		  "voice": "",
+		  "wait_time": 0
+		},
+		{
+		  "char_key": "lan",
+		  "text": "更准确地说：你是被裂隙“拉”过来的。裂隙会和别的世界共振，外来者不是传说。",
+		  "voice": "",
+		  "wait_time": 0
+		},
+		{
+		  "char_key": "du",
+		  "text": "先别纠结这个。锚晶裂纹在泄露信号，会把附近的叠界体都引过来。",
+		  "voice": "",
+		  "wait_time": 0
+		},
+		{
+		  "char_key": "lan",
+		  "text": "等一下……你身后那片空气在“折叠”。像是穿越时留下的裂口还没闭合！",
+		  "voice": "",
+		  "wait_time": 0
+		},
+		{
+		  "char_key": "protagonist",
+		  "text": "什么？(回头) ……那是……黑雾？",
+		  "voice": "",
+		  "wait_time": 0
+		},
+		{
+		  "char_key": "kun",
+		  "text": "阿莫西喜多。",
+		  "voice": "",
+		  "wait_time": 0
+		},
+		{
+		  "char_key": "lan",
+		  "text": "虚空精灵……不，该说是“叠界残相”——它是从未闭合的裂缝里漏出来的！",
+		  "voice": "",
+		  "wait_time": 0
+		},
+		{
+		  "char_key": "du",
+		  "text": "撤退一步！我来处理。你站我身后，小心它的下一步动作！",
+		  "voice": "",
+		  "wait_time": 0
+		},
+		{
+		  "char_key": "du",
+		  "text": "……听见了吗？周围的草在震——灵兽潮要到了。我要开始战斗了！",
+		  "voice": "",
+		  "wait_time": 0
+		},
+		{
+		  "char_key": "protagonist",
+		  "text": "等等，我还什么都不懂！",
+		  "voice": "",
+		  "wait_time": 0
+		},
+		{
+		  "char_key": "du",
+		  "text": "那就边打边学。活下来再问问题！",
+		  "voice": "",
+		  "wait_time": 0
+		}
+	  ],
+	  "after_dialogue": {
+		"goto_scene": "res://scenes/battle/TutorialBattle.tscn",
+		"set_progress": 2.5
+	  }
+	}
+  ]
+}

@@ -1,0 +1,136 @@
+[gd_scene format=3 uid="uid://d6nh1s4nm0gj"]
+
+[ext_resource type="Texture2D" uid="uid://eb3d6v6704i" path="res://assets/ui/hud/hud_bottom_bar.png" id="1_pvhah"]
+[ext_resource type="Script" uid="uid://cf3r4grqo1lmg" path="res://scripts/ui/main_hub.gd" id="1_ywywy"]
+[ext_resource type="PackedScene" uid="uid://bbo3kygd5bybx" path="res://scenes/map/MapView.tscn" id="2_7hf7u"]
+[ext_resource type="Texture2D" uid="uid://3x1tqkgjkio1" path="res://assets/ui/hud/ui_player_badge.png" id="2_y8yc3"]
+[ext_resource type="FontFile" uid="uid://cx5b1ir07rcry" path="res://assets/ui/fonts/SmileySans-Oblique.ttf" id="3_y8yc3"]
+[ext_resource type="Texture2D" uid="uid://nrfemx5qt2ai" path="res://assets/ui/hud/ui_map_title.png" id="3_ywywy"]
+[ext_resource type="PackedScene" uid="uid://c30p8ta8tdkle" path="res://scenes/ui/MapOverlay.tscn" id="6_cs26p"]
+
+[node name="MainHub" type="Control" unique_id=1716990535]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ywywy")
+
+[node name="MapRoot" type="Control" parent="." unique_id=1014938217]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MapView" parent="MapRoot" unique_id=2010932867 instance=ExtResource("2_7hf7u")]
+layout_mode = 1
+
+[node name="BG" type="TextureRect" parent="." unique_id=1865593918]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HUD" type="Control" parent="." unique_id=53739802]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BottomBar" type="TextureRect" parent="HUD" unique_id=1258099582]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -40.0
+grow_horizontal = 0
+grow_vertical = 0
+texture = ExtResource("1_pvhah")
+
+[node name="PlayerBadge" type="TextureRect" parent="HUD" unique_id=1221884270]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -340.0
+offset_right = 640.0
+grow_vertical = 0
+texture = ExtResource("2_y8yc3")
+
+[node name="TextArea" type="MarginContainer" parent="HUD/PlayerBadge" unique_id=1915327218]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 320
+theme_override_constants/margin_top = 200
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 50
+
+[node name="Col" type="VBoxContainer" parent="HUD/PlayerBadge/TextArea" unique_id=1777265513]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="LblName" type="Label" parent="HUD/PlayerBadge/TextArea/Col" unique_id=1721298719]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+
+[node name="LblLv" type="Label" parent="HUD/PlayerBadge/TextArea/Col" unique_id=2082094239]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_y8yc3")
+theme_override_font_sizes/font_size = 24
+
+[node name="MapWidget" type="Control" parent="HUD" unique_id=2027838562]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -162.5
+offset_right = 162.5
+offset_bottom = 75.0
+grow_horizontal = 2
+
+[node name="BtnMap" type="TextureButton" parent="HUD/MapWidget" unique_id=1858729841]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Bg" type="TextureRect" parent="HUD/MapWidget/BtnMap" unique_id=2061418923]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_ywywy")
+
+[node name="LblMapName" type="Label" parent="HUD/MapWidget" unique_id=193735806]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.48429972, 0.2961436, 8.663535e-07, 1)
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MapOverlay" parent="." unique_id=2058201997 instance=ExtResource("6_cs26p")]
+visible = false
+layout_mode = 1

@@ -1,0 +1,15 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+.godot/
+.import/
+*.import
+export/
+build/
+dist/
+.DS_Store
+Thumbs.db
+*~
+*.bak
+*.swp
+*.log

@@ -1,0 +1,178 @@
+{
+  "growth_types": {
+	"balanced": {
+	  "id": "balanced",               
+	  "name_en": "Balanced",           
+	  "name_cn": "均衡型",          
+	  "level_1": {
+		"hp": 60,
+		"atk": 10,
+		"def": 8,
+		"agi": 8,
+		"acc": 9,
+		"tal": 8
+	  },
+	  "level_20": {
+		"hp": 720,
+		"atk": 120,
+		"def": 96,
+		"agi": 96,
+		"acc": 108,
+		"tal": 96
+	  },
+	  "per_level": {
+		"hp": 34.74,
+		"atk": 5.79,
+		"def": 4.63,
+		"agi": 4.63,
+		"acc": 5.21,
+		"tal": 4.63
+	  }
+	},
+	"physical_atk": {
+	  "id": "physical_atk",
+	  "name_en": "Physical ATK",
+	  "name_cn": "攻击型",
+	  "level_1": {
+		"hp": 50,
+		"atk": 14,
+		"def": 6,
+		"agi": 8,
+		"acc": 8,
+		"tal": 6
+	  },
+	  "level_20": {
+		"hp": 550,
+		"atk": 168,
+		"def": 72,
+		"agi": 96,
+		"acc": 96,
+		"tal": 72
+	  },
+	  "per_level": {
+		"hp": 26.32,
+		"atk": 8.11,
+		"def": 3.47,
+		"agi": 4.63,
+		"acc": 4.63,
+		"tal": 3.47
+	  }
+	},
+	"special_atk": {
+	  "id": "special_atk",
+	  "name_en": "Special ATK (TAL)",
+	  "name_cn": "特攻型",
+	  "level_1": {
+		"hp": 50,
+		"atk": 8,
+		"def": 6,
+		"agi": 9,
+		"acc": 9,
+		"tal": 14
+	  },
+	  "level_20": {
+		"hp": 550,
+		"atk": 96,
+		"def": 72,
+		"agi": 108,
+		"acc": 108,
+		"tal": 168
+	  },
+	  "per_level": {
+		"hp": 26.32,
+		"atk": 4.63,
+		"def": 3.47,
+		"agi": 5.21,
+		"acc": 5.21,
+		"tal": 8.11
+	  }
+	},
+	"tank": {
+	  "id": "tank",
+	  "name_en": "Defensive Tank",
+	  "name_cn": "防御型",
+	  "level_1": {
+		"hp": 70,
+		"atk": 8,
+		"def": 12,
+		"agi": 6,
+		"acc": 7,
+		"tal": 7
+	  },
+	  "level_20": {
+		"hp": 840,
+		"atk": 96,
+		"def": 144,
+		"agi": 72,
+		"acc": 84,
+		"tal": 84
+	  },
+	  "per_level": {
+		"hp": 40.53,
+		"atk": 4.63,
+		"def": 6.95,
+		"agi": 3.47,
+		"acc": 4.05,
+		"tal": 4.05
+	  }
+	},
+	"support": {
+	  "id": "support",
+	  "name_en": "Support",
+	  "name_cn": "辅助型",
+	  "level_1": {
+		"hp": 65,
+		"atk": 6,
+		"def": 10,
+		"agi": 7,
+		"acc": 8,
+		"tal": 12
+	  },
+	  "level_20": {
+		"hp": 780,
+		"atk": 72,
+		"def": 120,
+		"agi": 84,
+		"acc": 96,
+		"tal": 144
+	  },
+	  "per_level": {
+		"hp": 37.63,
+		"atk": 3.47,
+		"def": 5.79,
+		"agi": 4.05,
+		"acc": 4.63,
+		"tal": 6.95
+	  }
+	},
+	"speed_atk": {
+	  "id": "speed_atk",
+	  "name_en": "Speed ATK",
+	  "name_cn": "敏攻型",
+	  "level_1": {
+		"hp": 45,
+		"atk": 12,
+		"def": 6,
+		"agi": 14,
+		"acc": 12,
+		"tal": 7
+	  },
+	  "level_20": {
+		"hp": 495,
+		"atk": 144,
+		"def": 72,
+		"agi": 168,
+		"acc": 144,
+		"tal": 84
+	  },
+	  "per_level": {
+		"hp": 23.68,
+		"atk": 6.95,
+		"def": 3.47,
+		"agi": 8.11,
+		"acc": 6.95,
+		"tal": 4.05
+	  }
+	}
+  }
+}

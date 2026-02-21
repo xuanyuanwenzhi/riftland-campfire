@@ -1,0 +1,214 @@
+{
+  "items": [
+	{
+	  "id": "ball_basic",
+	  "name_cn": "基础捕捉球",
+	  "name_en": "Basic Ball",
+	  "type": "ball",
+	  "sub_type": "capture",
+	  "rarity": "common",
+	  "icon": "res://assets/icons/ball_basic.png",
+	  "desc": "基础捕捉球，成功率一般。",
+
+	  "stack_max": 99,
+	  "sell_price": 15,
+
+	  "usable_in_battle": true,
+	  "usable_out_battle": false,
+	  "cooldown_turns": 0,
+	  "consume_on_use": true,
+
+	  "target": "enemy_single",
+	  "effect": {
+		"type": "capture",
+		"params": {
+		  "base_rate_pct": 60,
+		  "rare_penalty_pct": 20,
+		  "max_attempts": 3
+		}
+	  }
+	},
+	{
+	  "id": "ball_plus",
+	  "name_cn": "强化捕捉球",
+	  "name_en": "Plus Ball",
+	  "type": "ball",
+	  "sub_type": "capture",
+	  "rarity": "rare",
+	  "icon": "res://assets/icons/ball_plus.png",
+	  "desc": "更高成功率的捕捉球。",
+
+	  "stack_max": 99,
+	  "sell_price": 30,
+
+	  "usable_in_battle": true,
+	  "usable_out_battle": false,
+	  "cooldown_turns": 0,
+	  "consume_on_use": true,
+
+	  "target": "enemy_single",
+	  "effect": {
+		"type": "capture",
+		"params": {
+		  "base_rate_pct": 80,
+		  "rare_penalty_pct": 15,
+		  "max_attempts": 3
+		}
+	  }
+	},
+
+	{
+	  "id": "potion_hp_s",
+	  "name_cn": "小型生命药剂",
+	  "name_en": "Small HP Potion",
+	  "type": "consumable",
+	  "sub_type": "heal_hp",
+	  "rarity": "common",
+	  "icon": "res://assets/icons/potion_hp_s.png",
+	  "desc": "回复生命值 120。",
+
+	  "stack_max": 99,
+	  "sell_price": 10,
+
+	  "usable_in_battle": true,
+	  "usable_out_battle": true,
+	  "cooldown_turns": 1,
+	  "consume_on_use": true,
+
+	  "target": "ally_single",
+	  "effect": {
+		"type": "heal_hp",
+		"params": { "amount": 120 }
+	  }
+	},
+	{
+	  "id": "potion_hp_m",
+	  "name_cn": "中型生命药剂",
+	  "name_en": "Medium HP Potion",
+	  "type": "consumable",
+	  "sub_type": "heal_hp",
+	  "rarity": "rare",
+	  "icon": "res://assets/icons/potion_hp_m.png",
+	  "desc": "回复生命值 260。",
+
+	  "stack_max": 99,
+	  "sell_price": 22,
+
+	  "usable_in_battle": true,
+	  "usable_out_battle": true,
+	  "cooldown_turns": 2,
+	  "consume_on_use": true,
+
+	  "target": "ally_single",
+	  "effect": {
+		"type": "heal_hp",
+		"params": { "amount": 260 }
+	  }
+	},
+	{
+	  "id": "potion_mp_s",
+	  "name_cn": "小型能量药剂",
+	  "name_en": "Small MP Potion",
+	  "type": "consumable",
+	  "sub_type": "heal_mp",
+	  "rarity": "common",
+	  "icon": "res://assets/icons/potion_mp_s.png",
+	  "desc": "回复能量 40。",
+
+	  "stack_max": 99,
+	  "sell_price": 8,
+
+	  "usable_in_battle": true,
+	  "usable_out_battle": true,
+	  "cooldown_turns": 1,
+	  "consume_on_use": true,
+
+	  "target": "ally_single",
+	  "effect": {
+		"type": "heal_mp",
+		"params": { "amount": 40 }
+	  }
+	},
+	{
+	  "id": "purify_spray",
+	  "name_cn": "净化喷雾",
+	  "name_en": "Purify Spray",
+	  "type": "consumable",
+	  "sub_type": "cleanse",
+	  "rarity": "rare",
+	  "icon": "res://assets/icons/purify_spray.png",
+	  "desc": "清除目标所有负面状态。",
+
+	  "stack_max": 99,
+	  "sell_price": 18,
+
+	  "usable_in_battle": true,
+	  "usable_out_battle": true,
+	  "cooldown_turns": 2,
+	  "consume_on_use": true,
+
+	  "target": "ally_single",
+	  "effect": {
+		"type": "cleanse",
+		"params": { "remove_all_negative": true }
+	  }
+	},
+
+	{
+	  "id": "revive_stim",
+	  "name_cn": "复苏兴奋剂",
+	  "name_en": "Revive Stim",
+	  "type": "consumable",
+	  "sub_type": "revive_exhausted",
+	  "rarity": "epic",
+	  "icon": "res://assets/icons/revive_stim.png",
+	  "desc": "让力竭单位强行恢复战斗能力，但战斗结束后随机扣除1点培养值（训练负担）。",
+
+	  "stack_max": 99,
+	  "sell_price": 50,
+
+	  "usable_in_battle": true,
+	  "usable_out_battle": false,
+	  "cooldown_turns": 3,
+	  "consume_on_use": true,
+
+	  "target": "ally_single",
+	  "effect": {
+		"type": "revive_exhausted",
+		"params": {
+		  "revive_hp_pct": 0.30,
+		  "revive_mp_pct": 0.10,
+		  "remove_exhausted_state": true,
+		  "post_battle_penalty": {
+			"type": "training_points",
+			"amount": 1,
+			"random_attr": true,
+			"attr_pool": ["hp", "atk", "def", "agi", "acc", "tal"]
+		  }
+		}
+	  }
+	},
+
+	{
+	  "id": "training_chip",
+	  "name_cn": "训练芯片",
+	  "name_en": "Training Chip",
+	  "type": "upgrade",
+	  "sub_type": "growth",
+	  "rarity": "rare",
+	  "icon": "res://assets/icons/training_chip.png",
+	  "desc": "场外强化道具（示例）：不可战斗使用。",
+
+	  "stack_max": 99,
+	  "sell_price": 40,
+
+	  "usable_in_battle": false,
+	  "usable_out_battle": true,
+	  "cooldown_turns": 0,
+	  "consume_on_use": false,
+
+	  "target": "none",
+	  "effect": { "type": "upgrade_stub", "params": {} }
+	}
+  ]
+}

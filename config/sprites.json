@@ -1,0 +1,109 @@
+[
+  {
+	"id": "mon_ice_wisp",
+	"name": "霜语幽灵",
+	"elements": ["ICE", "SPR"],
+	"quality": "A",
+	"role": "special_atk",
+	"desc": "漂浮在寒雾中的灵体，会以冷风冻结敌人。",
+	"assets": {
+	  "icon": "res://assets/art/sprites/mon_ice_wisp_icon.png",
+	  "sprite": "res://assets/art/sprites/mon_ice_wisp.png"
+	},
+	"skill_slots": 4,
+	"learnset": [
+	  { "level": 1, "skill_id": "atk_basic" },
+	  { "level": 6, "skill_id": "cleanse_allies" },
+	  { "level": 10, "skill_id": "cold_wind_howl" }
+	]
+  },
+  {
+	"id": "mon_thunder_fern",
+	"name": "雷蕨兽",
+	"elements": ["ELE", "GRS"],
+	"quality": "S",
+	"role": "physical_atk",
+	"desc": "缠绕电弧的藤蔓不断蔓延，擅长压制前排。",
+	"assets": {
+	  "icon": "res://assets/art/sprites/mon_thunder_fern_icon.png",
+	  "sprite": "res://assets/art/sprites/mon_thunder_fern.png"
+	},
+	"skill_slots": 4,
+	"learnset": [
+	  { "level": 1, "skill_id": "atk_basic" },
+	  { "level": 5, "skill_id": "sweep" },
+	  { "level": 10, "skill_id": "thunder_spread_front" }
+	]
+  },
+  {
+	"id": "mon_wind_hare",
+	"name": "逐风兔",
+	"elements": ["WND"],
+	"quality": "B",
+	"role": "speed_atk",
+	"desc": "速度极快的小型灵兽，擅长为队伍补给能量。",
+	"assets": {
+	  "icon": "res://assets/art/sprites/mon_wind_hare_icon.png",
+	  "sprite": "res://assets/art/sprites/mon_wind_hare.png"
+	},
+	"skill_slots": 4,
+	"learnset": [
+	  { "level": 1, "skill_id": "atk_basic" },
+	  { "level": 4, "skill_id": "energy_give_all_except_self_offsets" }
+	]
+  },
+  {
+	"id": "mon_iron_guard",
+	"name": "铁卫龟",
+	"elements": ["MTL", "ROC"],
+	"quality": "A",
+	"role": "tank",
+	"desc": "披着金属甲壳的守护者，擅长为全队撑起防线。",
+	"assets": {
+	  "icon": "res://assets/art/sprites/mon_iron_guard_icon.png",
+	  "sprite": "res://assets/art/sprites/mon_iron_guard.png"
+	},
+	"skill_slots": 4,
+	"learnset": [
+	  { "level": 1, "skill_id": "atk_basic" },
+	  { "level": 6, "skill_id": "shield_allies" },
+	  { "level": 10, "skill_id": "immunity_allies" }
+	]
+  },
+  {
+	"id": "mon_rain_sheep",
+	"name": "甘霖绵灵",
+	"elements": ["WAT", "SPR"],
+	"quality": "B",
+	"role": "support",
+	"desc": "性情温和，能召来细雨治疗同伴。",
+	"assets": {
+	  "icon": "res://assets/art/sprites/mon_rain_sheep_icon.png",
+	  "sprite": "res://assets/art/sprites/mon_rain_sheep.png"
+	},
+	"skill_slots": 4,
+	"learnset": [
+	  { "level": 1, "skill_id": "atk_basic" },
+	  { "level": 3, "skill_id": "heal_allies_fixed" },
+	  { "level": 8, "skill_id": "heal_lowest_hp_pct" }
+	]
+  },
+  {
+	"id": "mon_battle_mole",
+	"name": "突击鼹",
+	"elements": ["FIT", "ROC"],
+	"quality": "S",
+	"role": "balanced",
+	"desc": "以直线冲锋撕开阵型，擅长对位打穿前排。",
+	"assets": {
+	  "icon": "res://assets/art/sprites/mon_battle_mole_icon.png",
+	  "sprite": "res://assets/art/sprites/mon_battle_mole.png"
+	},
+	"skill_slots": 4,
+	"learnset": [
+	  { "level": 1, "skill_id": "atk_basic" },
+	  { "level": 6, "skill_id": "brave_charge" },
+	  { "level": 12, "skill_id": "sweep" }
+	]
+  }
+]

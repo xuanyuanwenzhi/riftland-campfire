@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://6hl8vbida0l5"]
+
+[ext_resource type="Script" uid="uid://ttpx7fxfdicw" path="res://scripts/battle/unit_slot.gd" id="1_2v8fd"]
+[ext_resource type="Texture2D" uid="uid://cx5gj5sieqls8" path="res://assets/ui/hud/hp_bar_bg_s.png" id="2_7nfvb"]
+[ext_resource type="Texture2D" uid="uid://bmgi1ax6shq87" path="res://assets/art/sprites/mon_wind_hare.png" id="2_dwho1"]
+[ext_resource type="Texture2D" uid="uid://bampukeqa0put" path="res://assets/ui/hud/hp_bar_fill_s.png" id="3_dwho1"]
+[ext_resource type="Texture2D" uid="uid://cmngksgideggg" path="res://assets/ui/hud/mp_bar_fill_s.png" id="4_csv6f"]
+
+[node name="UnitSlot" type="Button" unique_id=742099750]
+custom_minimum_size = Vector2(200, 240)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1720.0
+offset_bottom = -840.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+mouse_default_cursor_shape = 2
+flat = true
+script = ExtResource("1_2v8fd")
+
+[node name="Highlight" type="ColorRect" parent="." unique_id=261221210]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 1, 1, 0.2)
+
+[node name="Content" type="MarginContainer" parent="." unique_id=2062056162]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="VBox" type="VBoxContainer" parent="Content" unique_id=726494994]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="SpriteBox" type="AspectRatioContainer" parent="Content/VBox" unique_id=1859339232]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="WigglePivot" type="Control" parent="Content/VBox/SpriteBox" unique_id=1963386553]
+layout_mode = 2
+
+[node name="Sprite" type="TextureRect" parent="Content/VBox/SpriteBox/WigglePivot" unique_id=173668960]
+custom_minimum_size = Vector2(200, 240)
+layout_mode = 0
+offset_right = 240.0
+offset_bottom = 240.0
+mouse_filter = 2
+texture = ExtResource("2_dwho1")
+stretch_mode = 6
+
+[node name="Bars" type="VBoxContainer" parent="Content/VBox/SpriteBox/WigglePivot/Sprite" unique_id=812156793]
+custom_minimum_size = Vector2(0, 22)
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -22.0
+offset_right = 1908.0
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 2
+
+[node name="HPBar" type="TextureProgressBar" parent="Content/VBox/SpriteBox/WigglePivot/Sprite/Bars" unique_id=629621048]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+mouse_filter = 2
+value = 100.0
+texture_under = ExtResource("2_7nfvb")
+texture_progress = ExtResource("3_dwho1")
+
+[node name="MPBar" type="TextureProgressBar" parent="Content/VBox/SpriteBox/WigglePivot/Sprite/Bars" unique_id=2078368137]
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+mouse_filter = 2
+texture_under = ExtResource("2_7nfvb")
+texture_progress = ExtResource("4_csv6f")
+
+[node name="Badges" type="HBoxContainer" parent="Content/VBox/SpriteBox/WigglePivot/Sprite" unique_id=2084047102]
+layout_mode = 0
+offset_left = -834.0
+offset_top = 244.0
+offset_right = 1074.0
+offset_bottom = 244.0
+mouse_filter = 2
+alignment = 1
+
+[node name="IntentTag" type="Label" parent="." unique_id=1991039457]
+layout_mode = 1
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = "WAIT"

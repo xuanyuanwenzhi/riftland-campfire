@@ -1,0 +1,339 @@
+[
+  {
+	"id": "atk_basic",
+	"name": "普通攻击",
+	"element": "NRM",
+	"element_name": "Normal",
+	"tags": ["basic", "damage"],
+	"desc": "造成基础伤害，并小幅回复能量。",
+	"cost": { "resource": "mp", "value": 0 },
+	"cooldown": { "turns": 0, "charges": 0 },
+	"accuracy": { "base": 1.0, "use_acc_stat": true },
+	"targeting": {
+	  "team": "enemy",
+	  "pattern": "single",
+	  "pick": "first_by_priority",
+	  "priority": { "depth": "front_to_back", "lane_rule": "same_lane_then_nearest", "tie_break": "random" }
+	},
+	"effects": [
+	  {
+		"type": "damage",
+		"chance": 1.0,
+		"roll_per_target": true,
+		"target_override": null,
+		"params": {
+		  "power": 4,
+		  "scale_stat": "atk",
+		  "damage_formula": "ratio_def_100",
+		  "multiplier_expr": "1.0"
+		}
+	  },
+	  {
+		"type": "restore_resource",
+		"chance": 1.0,
+		"roll_per_target": false,
+		"target_override": { "mode": "self" },
+		"params": {
+		  "resource": "mp",
+		  "value_expr": "2 + caster.tal * 0.1"
+		}
+	  }
+	],
+	"vfx": { "anim": "atk_basic", "sfx": "atk_basic", "hit_fx": "hit_basic" }
+  },
+
+  {
+	"id": "cold_wind_howl",
+	"name": "寒风呼啸",
+	"element": "ICE",
+	"element_name": "Ice",
+	"tags": ["damage", "enemy_all", "control"],
+	"desc": "对敌方全体造成伤害，并有30%概率使其冰冻。",
+	"cost": { "resource": "mp", "value": 80 },
+	"cooldown": { "turns": 0, "charges": 0 },
+	"accuracy": { "base": 0.8, "use_acc_stat": true },
+	"targeting": { "team": "enemy", "pattern": "all", "pick": "all_in_pattern" },
+	"effects": [
+	  {
+		"type": "damage",
+		"chance": 1.0,
+		"roll_per_target": true,
+		"target_override": null,
+		"params": { "power": 6, "scale_stat": "atk", "damage_formula": "ratio_def_100", "multiplier_expr": "1.0" }
+	  },
+	  {
+		"type": "apply_status",
+		"chance": 0.3,
+		"roll_per_target": true,
+		"target_override": null,
+		"params": { "status_id": "freeze", "duration_turns": 1, "stacks": { "mode": "set", "max": 1 } }
+	  }
+	],
+	"vfx": { "anim": "cold_wind_howl", "sfx": "cold_wind_howl", "hit_fx": "hit_ice" }
+  },
+
+  {
+	"id": "brave_charge",
+	"name": "勇往直前",
+	"element": "FIT",
+	"element_name": "Fighting",
+	"tags": ["damage", "lane_extend", "control"],
+	"desc": "对一横排造成伤害，并对第一个目标概率造成眩晕。",
+	"cost": { "resource": "mp", "value": 30 },
+	"cooldown": { "turns": 0, "charges": 0 },
+	"accuracy": { "base": 0.9, "use_acc_stat": true },
+	"targeting": {
+	  "team": "enemy",
+	  "pattern": "single",
+	  "pick": "first_by_priority",
+	  "priority": { "depth": "front_to_back", "lane_rule": "same_lane_then_nearest", "tie_break": "random" }
+	},
+	"effects": [
+	  {
+		"type": "damage",
+		"chance": 1.0,
+		"roll_per_target": true,
+		"target_override": {
+		  "mode": "offsets",
+		  "anchor": "main_target",
+		  "offsets": [[0, 0]]
+		},
+		"params": { "power": 6, "scale_stat": "atk", "damage_formula": "ratio_def_100", "multiplier_expr": "1.0" }
+	  },
+	  {
+		"type": "apply_status",
+		"chance": 0.25,
+		"roll_per_target": true,
+		"target_override": {
+		  "mode": "offsets",
+		  "anchor": "main_target",
+		  "offsets": [[0, 0]]
+		},
+		"params": { "status_id": "stun", "duration_turns": 1, "stacks": { "mode": "set", "max": 1 } }
+	  },
+	  {
+		"type": "damage",
+		"chance": 1.0,
+		"roll_per_target": true,
+		"target_override": {
+		  "mode": "offsets",
+		  "anchor": "main_target",
+		  "offsets": [[1, 0], [2, 0]]
+		},
+		"params": { "power": 6, "scale_stat": "atk", "damage_formula": "ratio_def_100", "multiplier_expr": "1.0" }
+	  }
+	],
+	"vfx": { "anim": "brave_charge", "sfx": "brave_charge", "hit_fx": "hit_slash" }
+  },
+
+  {
+	"id": "sweep",
+	"name": "横扫",
+	"element": "FIT",
+	"element_name": "Fighting",
+	"tags": ["damage", "spread_vertical"],
+	"desc": "对目标及其上下相邻单位造成伤害。",
+	"cost": { "resource": "mp", "value": 20 },
+	"cooldown": { "turns": 0, "charges": 0 },
+	"accuracy": { "base": 0.95, "use_acc_stat": true },
+	"targeting": { "team": "enemy", "pattern": "single", "pick": "first_by_priority",
+	  "priority": { "depth": "front_to_back", "lane_rule": "same_lane_then_nearest", "tie_break": "random" } },
+	"effects": [
+	  {
+		"type": "damage",
+		"chance": 1.0,
+		"roll_per_target": true,
+		"target_override": {
+		  "mode": "offsets",
+		  "anchor": "main_target",
+		  "offsets": [[0, 0], [0, 1], [0, -1]]
+		},
+		"params": { "power": 7, "scale_stat": "atk", "damage_formula": "ratio_def_100", "multiplier_expr": "1.0" }
+	  }
+	],
+	"vfx": { "anim": "sweep", "sfx": "sweep", "hit_fx": "hit_slash" }
+  },
+
+  {
+	"id": "shield_allies",
+	"name": "群体护盾",
+	"element": "SPR",
+	"element_name": "Spirit",
+	"tags": ["support", "shield", "ally_all"],
+	"desc": "为我方全体施加护盾（护盾量随自身属性缩放）。",
+	"cost": { "resource": "mp", "value": 40 },
+	"cooldown": { "turns": 0, "charges": 0 },
+	"accuracy": { "base": 1.0, "use_acc_stat": false },
+	"targeting": { "team": "ally", "pattern": "all", "pick": "all_in_pattern" },
+	"effects": [
+	  {
+		"type": "shield",
+		"chance": 1.0,
+		"roll_per_target": true,
+		"target_override": null,
+		"params": { "value_expr": "caster.tal * 1.5", "duration_turns": 2 }
+	  }
+	],
+	"vfx": { "anim": "shield_allies", "sfx": "shield_allies", "hit_fx": "hit_shield" }
+  },
+
+  {
+	"id": "heal_allies_fixed",
+	"name": "甘霖普照",
+	"element": "WAT",
+	"element_name": "Water",
+	"tags": ["support", "heal", "ally_all"],
+	"desc": "为我方全体恢复生命（固定值）。",
+	"cost": { "resource": "mp", "value": 45 },
+	"cooldown": { "turns": 0, "charges": 0 },
+	"accuracy": { "base": 1.0, "use_acc_stat": false },
+	"targeting": { "team": "ally", "pattern": "all", "pick": "all_in_pattern" },
+	"effects": [
+	  {
+		"type": "heal",
+		"chance": 1.0,
+		"roll_per_target": true,
+		"target_override": null,
+		"params": { "value": 30, "value_expr": null }
+	  }
+	],
+	"vfx": { "anim": "heal_allies_fixed", "sfx": "heal_allies_fixed", "hit_fx": "hit_heal" }
+  },
+
+  {
+	"id": "heal_lowest_hp_pct",
+	"name": "紧急疗愈",
+	"element": "GRS",
+	"element_name": "Grass",
+	"tags": ["support", "heal", "lowest_hp_pct"],
+	"desc": "为我方生命百分比最低的单位恢复生命（随自身属性缩放）。",
+	"cost": { "resource": "mp", "value": 25 },
+	"cooldown": { "turns": 0, "charges": 0 },
+	"accuracy": { "base": 1.0, "use_acc_stat": false },
+	"targeting": {
+	  "team": "ally",
+	  "pattern": "single",
+	  "pick": "by_query",
+	  "query": { "sort": "lowest_hp_pct", "include_self": true, "count": 1 }
+	},
+	"effects": [
+	  {
+		"type": "heal",
+		"chance": 1.0,
+		"roll_per_target": false,
+		"target_override": null,
+		"params": { "value_expr": "15 + caster.tal * 2.0" }
+	  }
+	],
+	"vfx": { "anim": "heal_lowest_hp_pct", "sfx": "heal_lowest_hp_pct", "hit_fx": "hit_heal" }
+  },
+
+  {
+	"id": "energy_give_all_except_self_offsets",
+	"name": "能量共振",
+	"element": "WND",
+	"element_name": "Wind",
+	"tags": ["support", "restore_resource", "ally_except_self"],
+	"desc": "为除自身外的所有友方回复能量（示例：用完整偏移表表达全体）。",
+	"cost": { "resource": "mp", "value": 35 },
+	"cooldown": { "turns": 0, "charges": 0 },
+	"accuracy": { "base": 1.0, "use_acc_stat": false },
+	"targeting": { "team": "self", "pattern": "self", "pick": "all_in_pattern" },
+	"effects": [
+	  {
+		"type": "restore_resource",
+		"chance": 1.0,
+		"roll_per_target": true,
+		"target_override": {
+		  "mode": "offsets",
+		  "anchor": "caster",
+		  "offsets": [
+			[-2, 2], [-1, 2], [0, 2], [1, 2], [2, 2],
+			[-2, 1], [-1, 1], [0, 1], [1, 1], [2, 1],
+			[-2, 0], [-1, 0], [1, 0], [2, 0],
+			[-2, -1], [-1, -1], [0, -1], [1, -1], [2, -1],
+			[-2, -2], [-1, -2], [0, -2], [1, -2], [2, -2]
+		  ]
+		},
+		"params": { "resource": "mp", "value": 20, "value_expr": null }
+	  }
+	],
+	"vfx": { "anim": "energy_give_all", "sfx": "energy_give_all", "hit_fx": "hit_energy" }
+  },
+
+  {
+	"id": "cleanse_allies",
+	"name": "净化之光",
+	"element": "SPR",
+	"element_name": "Spirit",
+	"tags": ["support", "cleanse", "ally_all"],
+	"desc": "清除我方全体所有负面状态。",
+	"cost": { "resource": "mp", "value": 30 },
+	"cooldown": { "turns": 0, "charges": 0 },
+	"accuracy": { "base": 1.0, "use_acc_stat": false },
+	"targeting": { "team": "ally", "pattern": "all", "pick": "all_in_pattern" },
+	"effects": [
+	  {
+		"type": "cleanse",
+		"chance": 1.0,
+		"roll_per_target": true,
+		"target_override": null,
+		"params": { "remove": "negative_status_only", "count": "all", "by_tag": [] }
+	  }
+	],
+	"vfx": { "anim": "cleanse_allies", "sfx": "cleanse_allies", "hit_fx": "hit_cleanse" }
+  },
+
+  {
+	"id": "immunity_allies",
+	"name": "圣盾庇护",
+	"element": "MTL",
+	"element_name": "Metal",
+	"tags": ["support", "immunity", "ally_all"],
+	"desc": "我方全体在2回合内免疫负面状态。",
+	"cost": { "resource": "mp", "value": 50 },
+	"cooldown": { "turns": 0, "charges": 0 },
+	"accuracy": { "base": 1.0, "use_acc_stat": false },
+	"targeting": { "team": "ally", "pattern": "all", "pick": "all_in_pattern" },
+	"effects": [
+	  {
+		"type": "grant_immunity",
+		"chance": 1.0,
+		"roll_per_target": true,
+		"target_override": null,
+		"params": { "immune_to": ["negative_status"], "duration_turns": 2, "block_mode": "all", "max_blocks": null }
+	  }
+	],
+	"vfx": { "anim": "immunity_allies", "sfx": "immunity_allies", "hit_fx": "hit_shield" }
+  },
+
+  {
+	"id": "thunder_spread_front",
+	"name": "雷霆蔓延",
+	"element": "ELE",
+	"element_name": "Electric",
+	"tags": ["damage", "front_row", "control"],
+	"desc": "对敌方前排造成伤害，并有40%概率使其麻痹。",
+	"cost": { "resource": "mp", "value": 35 },
+	"cooldown": { "turns": 0, "charges": 0 },
+	"accuracy": { "base": 0.9, "use_acc_stat": true },
+	"targeting": { "team": "enemy", "pattern": "front_row", "pick": "all_in_pattern" },
+	"effects": [
+	  {
+		"type": "damage",
+		"chance": 1.0,
+		"roll_per_target": true,
+		"target_override": null,
+		"params": { "power": 7, "scale_stat": "atk", "damage_formula": "ratio_def_100", "multiplier_expr": "1.0" }
+	  },
+	  {
+		"type": "apply_status",
+		"chance": 0.4,
+		"roll_per_target": true,
+		"target_override": null,
+		"params": { "status_id": "paralysis", "duration_turns": 2, "stacks": { "mode": "set", "max": 1 } }
+	  }
+	],
+	"vfx": { "anim": "thunder_spread_front", "sfx": "thunder_spread_front", "hit_fx": "hit_electric" }
+  }
+]

@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://cxfb6l4857b77"]
+
+[ext_resource type="Texture2D" uid="uid://di0k63vvjqg10" path="res://assets/ui/panels/panel_detalis_bg.png" id="1_s1sep"]
+[ext_resource type="Texture2D" uid="uid://cfyyepevy7pgg" path="res://assets/ui/hud/hp_bar_bg_m.png" id="2_ejffo"]
+[ext_resource type="Texture2D" uid="uid://q4063u81euuv" path="res://assets/ui/hud/hp_bar_fill_m.png" id="3_b182m"]
+[ext_resource type="Texture2D" uid="uid://udnh1mvx1ubg" path="res://assets/ui/hud/mp_bar_fill_m.png" id="4_ihw4g"]
+
+[node name="BottomPanel" type="Control" unique_id=1213688110]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="BG" type="TextureRect" parent="." unique_id=1493843271]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_s1sep")
+
+[node name="Overlay" type="Control" parent="." unique_id=844187822]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+
+[node name="BtnAttack" type="Button" parent="Overlay" unique_id=1999604289]
+layout_mode = 1
+offset_left = 577.0
+offset_top = 508.0
+offset_right = 759.0
+offset_bottom = 633.0
+focus_mode = 0
+text = "Attack"
+
+[node name="BtnWait" type="Button" parent="Overlay" unique_id=1681202454]
+layout_mode = 1
+offset_left = 853.0
+offset_top = 495.0
+offset_right = 940.0
+offset_bottom = 642.0
+focus_mode = 0
+text = "Wait"
+
+[node name="BtnSkill1" type="Button" parent="Overlay" unique_id=237839218]
+layout_mode = 0
+offset_left = 1048.0
+offset_top = 442.0
+offset_right = 1664.0
+offset_bottom = 518.0
+focus_mode = 0
+text = "Skill1"
+
+[node name="BtnSkill2" type="Button" parent="Overlay" unique_id=70855538]
+layout_mode = 0
+offset_left = 1038.0
+offset_top = 563.0
+offset_right = 1658.0
+offset_bottom = 647.0
+focus_mode = 0
+text = "Skill2"
+
+[node name="Avatar" type="TextureRect" parent="Overlay" unique_id=509447809]
+layout_mode = 1
+offset_left = 229.0
+offset_top = 284.0
+offset_right = 449.0
+offset_bottom = 480.0
+stretch_mode = 5
+
+[node name="NameLabel" type="Label" parent="Overlay" unique_id=1351240583]
+layout_mode = 0
+offset_left = 251.0
+offset_top = 552.0
+offset_right = 435.0
+offset_bottom = 575.0
+text = "Name"
+
+[node name="LevelLabel" type="Label" parent="Overlay" unique_id=2005540997]
+layout_mode = 0
+offset_left = 252.0
+offset_top = 588.0
+offset_right = 434.0
+offset_bottom = 611.0
+text = "Lv.10"
+
+[node name="BarsBox" type="VBoxContainer" parent="Overlay" unique_id=1848376568]
+layout_mode = 0
+offset_left = 526.0
+offset_top = 417.0
+offset_right = 964.0
+offset_bottom = 482.0
+
+[node name="HPBar" type="TextureProgressBar" parent="Overlay/BarsBox" unique_id=1593231013]
+layout_mode = 2
+value = 70.0
+texture_under = ExtResource("2_ejffo")
+texture_progress = ExtResource("3_b182m")
+
+[node name="MPBar" type="TextureProgressBar" parent="Overlay/BarsBox" unique_id=1758416936]
+layout_mode = 2
+value = 40.0
+texture_under = ExtResource("2_ejffo")
+texture_progress = ExtResource("4_ihw4g")

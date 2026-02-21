@@ -1,0 +1,153 @@
+[
+  {
+	"id": "center_simple_town_square_01",
+	"direction": "center",
+	"difficulty": "simple",
+	"difficulty_lv": 1,
+	"chapter": "晨光小镇",
+	"section": "镇心枢纽",
+	"sub_map": "镇心广场",
+	"bg_path": "res://assets/art/map/center/morning_town/town_square.png"
+  },
+  {
+	"id": "center_simple_shop_street_01",
+	"direction": "center",
+	"difficulty": "simple",
+	"difficulty_lv": 1,
+	"chapter": "晨光小镇",
+	"section": "镇心枢纽",
+	"sub_map": "商店街",
+	"bg_path": "res://assets/art/map/center/morning_town/shop_street.png"
+  },
+  {
+	"id": "center_simple_explore_guild_01",
+	"direction": "center",
+	"difficulty": "simple",
+	"difficulty_lv": 1,
+	"chapter": "晨光小镇",
+	"section": "镇心枢纽",
+	"sub_map": "探路协会大厅",
+	"bg_path": "res://assets/art/map/center/morning_town/explore_guild_hall.png"
+  },
+  {
+	"id": "center_simple_town_camp_01",
+	"direction": "center",
+	"difficulty": "simple",
+	"difficulty_lv": 1,
+	"chapter": "晨光小镇",
+	"section": "镇心枢纽",
+	"sub_map": "营地",
+	"bg_path": "res://assets/art/map/camp_1.png"
+  },
+  {
+	"id": "center_simple_town_gate_01",
+	"direction": "center",
+	"difficulty": "simple",
+	"difficulty_lv": 1,
+	"chapter": "晨光小镇",
+	"section": "外缘通道",
+	"sub_map": "南门驿道",
+	"bg_path": "res://assets/art/map/center/morning_town/south_gate_road.png"
+  },
+  {
+	"id": "south_simple_greenrain_dew_path_01",
+	"direction": "south",
+	"difficulty": "simple",
+	"difficulty_lv": 6,
+	"chapter": "绿潮雨野",
+	"section": "晨露森巷",
+	"sub_map": "引露林径",
+	"bg_path": "res://assets/art/map/south/green_rainfield/dew_alley/dew_path.png"
+  },
+  {
+	"id": "south_simple_greenrain_flower_creek_bridge_01",
+	"direction": "south",
+	"difficulty": "simple",
+	"difficulty_lv": 6,
+	"chapter": "绿潮雨野",
+	"section": "晨露森巷",
+	"sub_map": "浣花溪桥",
+	"bg_path": "res://assets/art/map/south/green_rainfield/dew_alley/flower_creek_bridge.png"
+  },
+  {
+	"id": "south_simple_greenrain_dew_grass_slope_01",
+	"direction": "south",
+	"difficulty": "simple",
+	"difficulty_lv": 6,
+	"chapter": "绿潮雨野",
+	"section": "晨露森巷",
+	"sub_map": "凝珠草坡",
+	"bg_path": "res://assets/art/map/south/green_rainfield/dew_alley/dew_grass_slope.png"
+  },
+  {
+	"id": "south_simple_greenrain_treehollow_post_01",
+	"direction": "south",
+	"difficulty": "simple",
+	"difficulty_lv": 6,
+	"chapter": "绿潮雨野",
+	"section": "晨露森巷",
+	"sub_map": "树洞邮驿坊",
+	"bg_path": "res://assets/art/map/south/green_rainfield/dew_alley/treehollow_post.png"
+  },
+
+  {
+	"id": "south_simple_greenrain_sunfield_guard_rows_01",
+	"direction": "south",
+	"difficulty": "simple",
+	"difficulty_lv": 6,
+	"chapter": "绿潮雨野",
+	"section": "晴风葵野",
+	"sub_map": "护葵田垄阵",
+	"bg_path": "res://assets/art/map/south/green_rainfield/sunfield/guard_rows.png"
+  },
+  {
+	"id": "south_simple_greenrain_farm_tool_shed_01",
+	"direction": "south",
+	"difficulty": "simple",
+	"difficulty_lv": 6,
+	"chapter": "绿潮雨野",
+	"section": "晴风葵野",
+	"sub_map": "耘谷农具舍",
+	"bg_path": "res://assets/art/map/south/green_rainfield/sunfield/farm_tool_shed.png"
+  },
+  {
+	"id": "south_simple_greenrain_honey_beehives_01",
+	"direction": "south",
+	"difficulty": "simple",
+	"difficulty_lv": 6,
+	"chapter": "绿潮雨野",
+	"section": "晴风葵野",
+	"sub_map": "蜜语蜂箱阵",
+	"bg_path": "res://assets/art/map/south/green_rainfield/sunfield/honey_beehives.png"
+  },
+  {
+	"id": "south_simple_greenrain_pasture_fence_01",
+	"direction": "south",
+	"difficulty": "simple",
+	"difficulty_lv": 6,
+	"chapter": "绿潮雨野",
+	"section": "晴风葵野",
+	"sub_map": "牧风栅栏坪",
+	"bg_path": "res://assets/art/map/south/green_rainfield/sunfield/pasture_fence.png"
+  },
+  {
+	"id": "south_simple_greenrain_windmill_canal_01",
+	"direction": "south",
+	"difficulty": "simple",
+	"difficulty_lv": 6,
+	"chapter": "绿潮雨野",
+	"section": "晴风葵野",
+	"sub_map": "风车灌渠枢纽",
+	"bg_path": "res://assets/art/map/south/green_rainfield/sunfield/windmill_canal.png"
+  },
+  {
+	"id": "south_simple_greenrain_market_corner_01",
+	"direction": "south",
+	"difficulty": "simple",
+	"difficulty_lv": 6,
+	"chapter": "绿潮雨野",
+	"section": "晴风葵野",
+	"sub_map": "晴野市集角",
+	"bg_path": "res://assets/art/map/south/green_rainfield/sunfield/market_corner.png"
+  }
+]

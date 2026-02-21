@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://c30p8ta8tdkle"]
+
+[ext_resource type="Texture2D" uid="uid://ba2qr4yvjk4cw" path="res://assets/ui/panels/panel_map_bg.png" id="1_jejsp"]
+[ext_resource type="Script" uid="uid://b1a03lvqul3yn" path="res://scripts/ui/map_overlay.gd" id="1_ven7r"]
+
+[node name="MapOverlay" type="Control" unique_id=2058201997]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ven7r")
+
+[node name="Backdrop" type="Button" parent="." unique_id=1734614504]
+modulate = Color(1, 1, 1, 0.14117648)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Content" type="Control" parent="." unique_id=1869280703]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -730.0
+offset_top = -474.0
+offset_right = 730.0
+offset_bottom = 474.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MapBg" type="TextureRect" parent="Content" unique_id=1151456071]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -730.0
+offset_top = -474.0
+offset_right = 730.0
+offset_bottom = 474.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_jejsp")
+stretch_mode = 5
